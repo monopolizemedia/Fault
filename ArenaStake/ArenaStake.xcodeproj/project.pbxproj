@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		079D14C22EEA4001003AB2CB /* BulletTournament.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14C02EEA4001003AB2CB /* BulletTournament.swift */; };
-		079D14C32EEA4002003AB2CB /* BulletBracketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14C12EEA4002003AB2CB /* BulletBracketView.swift */; };
-		079D14C12EEA39F2003AB2CB /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14BF2EEA39F2003AB2CB /* HapticManager.swift */; };
 		0724D19E2EDE7DAD008D82CA /* HoopingGame3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0724D19D2EDE7DAD008D82CA /* HoopingGame3D.swift */; };
 		076282252EE8BB3F00C70981 /* HillClimbGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076282242EE8BB3E00C70981 /* HillClimbGame.swift */; };
 		076282272EE8D37D00C70981 /* BallsGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076282262EE8D37D00C70981 /* BallsGame.swift */; };
 		0762822B2EE8E03B00C70981 /* SnakesGameMultiplayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0762822A2EE8E03B00C70981 /* SnakesGameMultiplayer.swift */; };
+		076AE3CA2EF64E8B00EF204F /* CryptoWallet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076AE3C92EF64E8B00EF204F /* CryptoWallet.swift */; };
+		076AE3CC2EF64ED800EF204F /* WalletView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076AE3CB2EF64ED800EF204F /* WalletView.swift */; };
+		076AE3CE2EF64F4800EF204F /* CryptoWalletManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076AE3CD2EF64F4800EF204F /* CryptoWalletManager.swift */; };
 		079654572EE13E7000BBCB29 /* OnlineGameWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079654562EE13E7000BBCB29 /* OnlineGameWrapper.swift */; };
 		079A5EDA2EE124B5001D6D74 /* BlockBlastGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A5ED92EE124B5001D6D74 /* BlockBlastGame.swift */; };
 		079A5EDC2EE12C01001D6D74 /* TriviaDuelGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A5EDB2EE12C01001D6D74 /* TriviaDuelGame.swift */; };
@@ -22,6 +22,9 @@
 		079A5EE32EE13068001D6D74 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 079A5EE22EE13068001D6D74 /* FirebaseFirestore */; };
 		079B587B2EDE28390036F6F3 /* FlappyFrenzyGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079B587A2EDE28390036F6F3 /* FlappyFrenzyGame.swift */; };
 		079B587D2EDE28400036F6F4 /* HoopingGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079B587C2EDE28400036F6F4 /* HoopingGame.swift */; };
+		079D14C12EEA39F2003AB2CB /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14BF2EEA39F2003AB2CB /* HapticManager.swift */; };
+		079D14C22EEA4001003AB2CB /* BulletTournament.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14C02EEA4001003AB2CB /* BulletTournament.swift */; };
+		079D14C32EEA4002003AB2CB /* BulletBracketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D14C12EEA4002003AB2CB /* BulletBracketView.swift */; };
 		07EFD4A72EDA62F700A57C6C /* playstore.png in Resources */ = {isa = PBXBuildFile; fileRef = 07EFD4A52EDA62F700A57C6C /* playstore.png */; };
 		07EFD4A82EDA62F700A57C6C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 07EFD4A42EDA62F700A57C6C /* Assets.xcassets */; };
 		07EFD4A92EDA62F700A57C6C /* appstore.png in Resources */ = {isa = PBXBuildFile; fileRef = 07EFD4A32EDA62F700A57C6C /* appstore.png */; };
@@ -47,6 +50,9 @@
 		076282242EE8BB3E00C70981 /* HillClimbGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HillClimbGame.swift; sourceTree = "<group>"; };
 		076282262EE8D37D00C70981 /* BallsGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallsGame.swift; sourceTree = "<group>"; };
 		0762822A2EE8E03B00C70981 /* SnakesGameMultiplayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakesGameMultiplayer.swift; sourceTree = "<group>"; };
+		076AE3C92EF64E8B00EF204F /* CryptoWallet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoWallet.swift; sourceTree = "<group>"; };
+		076AE3CB2EF64ED800EF204F /* WalletView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletView.swift; sourceTree = "<group>"; };
+		076AE3CD2EF64F4800EF204F /* CryptoWalletManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoWalletManager.swift; sourceTree = "<group>"; };
 		079654562EE13E7000BBCB29 /* OnlineGameWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineGameWrapper.swift; sourceTree = "<group>"; };
 		079A5ED92EE124B5001D6D74 /* BlockBlastGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockBlastGame.swift; sourceTree = "<group>"; };
 		079A5EDB2EE12C01001D6D74 /* TriviaDuelGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaDuelGame.swift; sourceTree = "<group>"; };
@@ -93,6 +99,7 @@
 		079D14C02EEA39F2003AB2CB /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				076AE3CD2EF64F4800EF204F /* CryptoWalletManager.swift */,
 				079D14BF2EEA39F2003AB2CB /* HapticManager.swift */,
 			);
 			path = Services;
@@ -111,6 +118,7 @@
 		A1111111229E1111 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				076AE3C92EF64E8B00EF204F /* CryptoWallet.swift */,
 				A1000005229E0004 /* User.swift */,
 				A1000006229E0005 /* Game.swift */,
 				079D14C02EEA4001003AB2CB /* BulletTournament.swift */,
@@ -160,6 +168,7 @@
 		A1FFFFFF229EFFFF /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				076AE3CB2EF64ED800EF204F /* WalletView.swift */,
 				079654562EE13E7000BBCB29 /* OnlineGameWrapper.swift */,
 				A1000002229E0001 /* ContentView.swift */,
 				A1000007229E0006 /* PlayView.swift */,
@@ -263,6 +272,7 @@
 				079D14C22EEA4001003AB2CB /* BulletTournament.swift in Sources */,
 				079D14C32EEA4002003AB2CB /* BulletBracketView.swift in Sources */,
 				079D14C12EEA39F2003AB2CB /* HapticManager.swift in Sources */,
+				076AE3CC2EF64ED800EF204F /* WalletView.swift in Sources */,
 				0724D19E2EDE7DAD008D82CA /* HoopingGame3D.swift in Sources */,
 				079A5EDC2EE12C01001D6D74 /* TriviaDuelGame.swift in Sources */,
 				076282272EE8D37D00C70981 /* BallsGame.swift in Sources */,
@@ -270,6 +280,7 @@
 				A1000002229E0002 /* ContentView.swift in Sources */,
 				A1000004229E0004 /* AppTheme.swift in Sources */,
 				A1000005229E0005 /* User.swift in Sources */,
+				076AE3CE2EF64F4800EF204F /* CryptoWalletManager.swift in Sources */,
 				A1000006229E0006 /* Game.swift in Sources */,
 				A1000007229E0007 /* PlayView.swift in Sources */,
 				A1000008229E0008 /* ResultsView.swift in Sources */,
@@ -278,6 +289,7 @@
 				0762822B2EE8E03B00C70981 /* SnakesGameMultiplayer.swift in Sources */,
 				079B587B2EDE28390036F6F3 /* FlappyFrenzyGame.swift in Sources */,
 				079B587D2EDE28400036F6F4 /* HoopingGame.swift in Sources */,
+				076AE3CA2EF64E8B00EF204F /* CryptoWallet.swift in Sources */,
 				A100000A229E000A /* ProfileView.swift in Sources */,
 				A100000B229E000B /* GameDetailView.swift in Sources */,
 				A100000C229E000C /* GamePlaceholderView.swift in Sources */,

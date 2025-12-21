@@ -378,7 +378,9 @@ struct HighScoreRow: View {
 struct SettingsView: View {
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var authManager: AuthManager
+    @EnvironmentObject var userManager: UserManager
     @State private var showSignOutConfirm = false
+    @State private var showWallet = false
     
     var body: some View {
         NavigationView {
@@ -386,7 +388,42 @@ struct SettingsView: View {
                 Section("Account") {
                     SettingsRow(iconName: "person.fill", title: "Account Info", color: AppTheme.primaryBlue)
                     SettingsRow(iconName: "lock.fill", title: "Security", color: AppTheme.primaryBlue)
-                    SettingsRow(iconName: "creditcard.fill", title: "Payment Methods", color: AppTheme.cashColor)
+                    Button(action: { showWallet = true }) {
+                        SettingsRow(iconName: "creditcard.fill", title: "Payment Methods", color: AppTheme.cashColor)
+                    }
+                }
+                
+                Section("Wallet") {
+                    Button(action: { showWallet = true }) {
+                        HStack(spacing: 12) {
+                            Image(systemName: "bitcoinsign.circle.fill")
+                                .font(.body)
+                                .foregroundColor(.orange)
+                                .frame(width: 24)
+                            
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Crypto Wallet")
+                                    .foregroundColor(AppTheme.textPrimary)
+                                Text("Bitcoin, Ethereum, BNB, Solana")
+                                    .font(.caption)
+                                    .foregroundColor(AppTheme.textMuted)
+                            }
+                            
+                            Spacer()
+                            
+                            Image(systemName: "chevron.right")
+                                .font(.caption)
+                                .foregroundColor(AppTheme.textMuted)
+                        }
+                    }
+                    
+                    Button(action: { showWallet = true }) {
+                        SettingsRow(iconName: "arrow.down.circle.fill", title: "Deposit Crypto", color: AppTheme.successGreen)
+                    }
+                    
+                    Button(action: { showWallet = true }) {
+                        SettingsRow(iconName: "arrow.up.circle.fill", title: "Withdraw Funds", color: AppTheme.warningOrange)
+                    }
                 }
                 
                 Section("Preferences") {
@@ -437,6 +474,10 @@ struct SettingsView: View {
                     }
                     .foregroundColor(AppTheme.primaryBlue)
                 }
+            }
+            .sheet(isPresented: $showWallet) {
+                WalletView()
+                    .environmentObject(userManager)
             }
         }
     }
